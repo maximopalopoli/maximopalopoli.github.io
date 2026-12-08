@@ -83,6 +83,7 @@
                 <span class="label">Data &amp; infra</span>
                 <div class="tags">
                     <button>PostgreSQL</button>
+                    <button>PostGIS</button>
                     <button>Redis</button>
                     <button>Docker</button>
                     <button>Prometheus</button>
@@ -159,6 +160,16 @@
         <section>
             <h2>Projects</h2>
             <p class="muted">Personal and academic projects</p>
+
+            <article class="item" id="notibondi">
+                <div class="head">
+                    <h3><a href="https://github.com/maximopalopoli/notibondi">notibondi</a></h3>
+                    <p class="stack"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>PostGIS</span><span>Docker</span></p>
+                </div>
+                <p>Web app for Buenos Aires buses: nearby stops, the next arrivals (live from the city's real-time feed, scheduled when there's no live data) and each line's live buses on a map.</p>
+                <p class="extra">Written by hand in Python. It imports the city's GTFS (29M stop times) into PostGIS with COPY, refreshes the real-time feed in background asyncio tasks and keeps the last good data when the API fails. Jinja2 + htmx front end, installable as a PWA, CI on GitHub Actions.</p>
+                <p class="more"><button data-more="Show more">Show more</button></p>
+            </article>
 
             <article class="item" id="reservoir-pressure-web">
                 <div class="head">
